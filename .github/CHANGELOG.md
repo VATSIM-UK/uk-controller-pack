@@ -1,5 +1,6 @@
 # Changes from release 2026/12 to 2026/13
-1. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency
+1. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency - thanks to @Liaely (Lily Unitt)
+2. AIRAC (2612) - Updated Aberdeen (EGPD) Sector D minimum altitude - thanks to @Liaely (Lily Unitt)
 
 # Changes from release 2026/11 to 2026/12
 1. Enhancement - Updated Bristol (EGGD) to new symbology - thanks to @spacenano (Samuel Lefevre)
