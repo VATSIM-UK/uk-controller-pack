@@ -1,3 +1,6 @@
+# Changes from release 2026/12 to 2026/13
+1. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency
+
 # Changes from release 2026/11 to 2026/12
 1. Enhancement - Updated Bristol (EGGD) to new symbology - thanks to @spacenano (Samuel Lefevre)
 2. Enhancement - Updated NODE symbology for EGLL/EGKK RMA, added extended western edge of N57 for Heathrow (EGLL) Westerly RMA and added A-B line to Gatwick (EGKK) RMA - thanks to @spacenano (Samuel Lefevre)
