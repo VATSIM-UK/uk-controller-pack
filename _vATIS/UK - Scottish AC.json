@@ -878,7 +878,7 @@
       },
       "notamsBeforeFreeText": false,
       "airportConditionsBeforeFreeText": false,
-      "frequency": 124700000,
+      "frequency": 133730000,
       "useDecimalTerminology": true,
       "atisVoice": {
         "useTextToSpeech": true,
