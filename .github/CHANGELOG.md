@@ -2,6 +2,8 @@
 1. Enhancement - Added Heathrow (EGLL) and Manchester (EGCC) dual ATIS stations to vATIS area profiles - thanks to @frazerxyz (Frazer Scully)
 2. AIRAC (2613) - Updated Inverness (EGPE) ATIS frequency - thanks to @Liaely (Lily Unitt)
 3. AIRAC (2612) - Updated Aberdeen (EGPD) Sector D minimum altitude - thanks to @Liaely (Lily Unitt)
+4. AIRAC (2613) - Updated AMA near Norwich - thanks to @Liaely (Lily Unitt)
+5. AIRAC (2613) - Updated EGNS MSAW sectors - thanks to @Liaely (Lily Unitt)
 
 # Changes from release 2026/11 to 2026/12
 1. Enhancement - Updated Bristol (EGGD) to new symbology - thanks to @spacenano (Samuel Lefevre)
